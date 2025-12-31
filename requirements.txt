@@ -1,0 +1,22 @@
+# Core serving + RAG
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+anyio>=4.4
+numpy>=1.26
+faiss-cpu>=1.8
+sentence-transformers>=3.0
+
+# Optional: language detection (simple)
+langdetect>=1.0.9
+
+# Optional: for local LLM via llama-cpp-python (GGUF)
+# llama-cpp-python>=0.3.2
+
+# Fine-tuning (GPU recommended)
+# transformers>=4.44
+# datasets>=2.20
+# peft>=0.12
+# trl>=0.9
+# accelerate>=0.33
+# bitsandbytes>=0.43
